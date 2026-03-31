@@ -1,0 +1,132 @@
+.Topnewslines .right .topNews .balita .imgi{
+    width: 170px;
+    height: 120px;
+    background: url(image/oil.jpg)
+    
+}
+.Topnewslines .right .topNews .balita .imgw{
+    width: 170px;
+    height: 120px;
+    background: url(image/download\ \(1\).jpg)
+    
+}
+.Topnewslines .right .topNews .balita .imgq{
+    width: 170px;
+    height: 120px;
+    background: url(image/download\ \(2\).jpg)
+    
+}
+.page2 .news .newsBox .newsCard .imgc{
+    width: 100%;
+    height: 150px;
+    background: url(sports/download\ \(3\).jpg);
+}
+.page2 .news .newsBox .newsCard .imgm{
+    width: 100%;
+    height: 150px;
+    background: url(sports/download.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.page2 .news .newsBox .newsCard .imgas{
+    width: 100%;
+    height: 150px;
+    background: url(sports/download\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.page2 .news .newsBox .newsCard .imgese{
+    width: 100%;
+    height: 150px;
+    background: url(sports/download\ \(2\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.page2 .news .newsBox .newsCard .imgss{
+    width: 100%;
+    height: 150px;
+    background: url(sports/download\ \(4\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.page2 .news .newsBox .newsCard .imgaa{
+    width: 100%;
+    height: 150px;
+    background: url(business/show.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+.page2 .news .newsBox .newsCard .imgeee{
+    width: 100%;
+    height: 150px;
+    background: url(business/sb.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+.page2 .news .newsBox .newsCard .imgvv{
+    width: 100%;
+    height: 150px;
+    background: url(business/na.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+.page2 .news .newsBox .newsCard .imgx{
+    width: 100%;
+    height: 150px;
+    background: url(business/news.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+.page2 .news .newsBox .newsCard .imgz{
+    width: 100%;
+    height: 150px;
+    background: url(business/427_240_Ger_10_29-03-2026-1338_-20260329133811.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+.page2 .news .newsBox .newsCard .imgmmm{
+    width: 100%;
+    height: 150px;
+    background: url(technology/tekenologia.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+.page2 .news .newsBox .newsCard .imgzx{
+    width: 100%;
+    height: 150px;
+    background: url(technology/tec.avif);
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+.page2 .news .newsBox .newsCard .imgcv{
+    width: 100%;
+    height: 150px;
+    background: url(technology/07ca5ef0-2c8d-11f1-8df6-2d506a26a9e8.jpg.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+.page2 .news .newsBox .newsCard .imgdd{
+    width: 100%;
+    height: 150px;
+    background: url(technology/wow.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+.page2 .news .newsBox .newsCard .imgasd{
+    width: 100%;
+    height: 150px;
+    background: url(technology/ai.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}

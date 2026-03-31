@@ -1,0 +1,216 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: #000000;
+    font-family: 'Ubuntu', sans-serif;
+    width: 100%;
+    min-height: 100vh;
+    color: #ffffff;
+}
+
+::-webkit-scrollbar{
+    width: 8px;
+}
+::-webkit-scrollbar-track{
+   background-color: transparent;
+   
+}
+::-webkit-scrollbar-thumb{
+   background-color: #999;
+   border-radius: 100px;
+}
+.Topnewslines .right .topNews::-webkit-scrollbar{
+    width: 6px;
+}
+.Topnewslines .right .topNews::-webkit-scrollbar-thumb{
+    background-color: #777;
+}
+
+
+
+.header{
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 50px;
+    background-color: #0b0b11;
+
+}
+.News{
+    font-size: 45px;
+    font-weight: 700;
+    cursor: pointer;
+
+}
+nav ul{
+    display: flex;
+}
+nav ul li{
+    list-style: none;
+    margin: 0 15px;
+    padding: 0 10px;
+    border-left: 1px solid rgba(255, 255, 255, 0);
+    border-right: 1px solid #fff0;
+    transition: 0.3s;
+
+}
+nav ul li:hover{
+    border-left: 1px solid #fff;
+    border-right: 1px solid #fff;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+.Topnewslines{
+    padding: 100px 50px 50px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    
+}
+.Topnewslines h2{
+    color: rgb(255, 255, 255);
+}
+.Topnewslines .left{
+    padding: 10px 30px;
+    
+    
+     
+}
+.Topnewslines .left >.title{
+
+    font-size: 20px;
+    padding: 15px;
+    text-align: center;
+    
+}
+
+.Topnewslines .left .text{
+    padding: 20px 15px 10px;
+}
+.Topnewslines .left .text .title h2{
+    font-size: 20px;
+    letter-spacing: 1px;
+    display: inline;
+    cursor: pointer;
+}
+.Topnewslines .left .text .title h2:hover{
+    text-decoration: underline;
+}
+
+.Topnewslines .left .text .description{
+    font-size: 15px;
+    margin: 10px;
+    color: #706262;
+    letter-spacing: 1px;
+    cursor:pointer;
+    display: inline;
+
+}
+.Topnewslines .right{
+    padding: 10px;
+    width: 1005;
+    height: 500px;
+    
+}
+.Topnewslines .right > .title {
+    font-size: 20px;
+    padding: 15px;
+    text-align: center;
+}
+.Topnewslines .right .topNews{
+    padding: 7px;
+    height: 85%;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    overflow-y: scroll;
+}
+.Topnewslines .right .topNews .balita{
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.Topnewslines .right .topNews .balita .img{
+    width: 170px;
+    height: 120px;
+    background: url(image/war.jpg)
+    
+}
+.Topnewslines .right .topNews .balita .imga{
+    width: 170px;
+    height: 120px;
+    background: url(image/war2.jpg)
+    
+}
+.Topnewslines .right .topNews .balita .text{
+    margin-left: 10px;
+    color: #ffffff;
+
+}
+.Topnewslines .right .topNews .balita .text .title{
+    cursor: pointer;
+}
+.Topnewslines .right .topNews .balita .text .title:hover{
+    text-decoration: underline;
+}
+.page2{
+    width: 165%;
+    background-color: #16161d;
+    min-height: 100vh;
+    padding: 50px;
+}
+.page2 .news{
+    padding: 50px 0;
+    border-bottom: 1px solid #555;
+}
+.page2 .news:last-child{
+    padding: 30px 0;
+    border-bottom: none;
+}
+.page2 .news > .title h2{
+    font-size: 40px;
+    cursor: pointer;
+    display: inline;
+}
+.page2 .news > .title h2:hover{
+    text-decoration: underline;
+}
+.page2 .news .newsBox{
+    width: 100%;
+    background-color: #16161d;
+    margin-top: 20px;
+    display: flex;
+}
+.page2 .news .newsBox .newsCard{
+    width: calc(100% / 5 - 20px);
+    margin: 10px;
+    
+}
+.page2 .news .newsBox .newsCard .img{
+    width: 100%;
+    height: 150px;
+    background-color: red;
+}
+
+.page2 .news .newsBox .newsCard .text{
+    padding: 10px;
+}
+
+.page2 .news .newsBox .newsCard .text .title p{
+    font-size: 15px;
+    display: inline;
+    cursor: pointer;
+}
+.page2 .news .newsBox .newsCard .title p:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
